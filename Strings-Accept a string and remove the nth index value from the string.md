@@ -1,35 +1,35 @@
-# Regex in Python: Filter Words Without the Letter 'e'
+# Module-3
+# 🧹 Strings-Remove Nth Index Character from a String
+
 # Name: Siva Sakthi A
 # Reg No :212224223005
 
 ## 🎯 Aim
-To write a Python program that filters out and returns all elements from a list **that do not contain the letter `'e'`**, using **regular expressions (regex)**.
+To write a Python program that accepts a string and removes the character at a specified index.
 
 ## 🧠 Algorithm
-1. Import the `re` module.
-2. Initialize an empty list `l1` to store results.
-3. Define a list of words:  
-   `items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']`
-4. Iterate through each word in the list:
-   - Use `re.search(r"e", i)` to check if the word contains `'e'`.
-   - If **not**, append the word to `l1`.
-5. Print the final filtered list.
+1. Define a function named `remove` that takes the input string as an argument.
+2. Read the index `n` from the user input.
+3. Initialize an empty string `a` to store the new string.
+4. Iterate over each index of the string using a `for` loop.
+5. Check if the current index `i` is not equal to `n`.
+6. If `i != n`, append the character at index `i` to string `a`.
+7. After the loop, return the modified string `a`.
+8. Print the final result.
 
-## 🧾 Program
+## 💻 Program
 ```
-import re
-l1=[] 
-
-items=['goal', 'new', 'user', 'sit', 'eat', 'dinner'] 
-for i in items: 
-
-   if not re.search(r"e",i): 
-      l1.append(i) 
-
-print(l1)
+def remove(a,n):
+    for i in range(0,len(a)):
+        if(i!=n):
+            print(a[i],end='')
+a=input()
+n=int(input())
+remove(a,n)
 ```
 ## Output
-<img width="405" height="139" alt="image" src="https://github.com/user-attachments/assets/5e9953c8-c2f5-454b-9bb9-88d7bb548f51" />
+<img width="685" height="142" alt="image" src="https://github.com/user-attachments/assets/028b13f0-7e77-489b-891c-781a70ee45a7" />
+
 
 ## Result
-Thus, the program has been successfully executed.
+Thus the program has been successfully executed
